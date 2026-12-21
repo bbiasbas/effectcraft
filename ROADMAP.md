@@ -36,8 +36,7 @@ in [docs/gaps.md](docs/gaps.md).
   the features.
 - **Real use: ≈ 30–50% (estimated, not yet measured).** Whether someone who uses After Effects for
   a living can do client work in EffectCraft. What holds it back:
-  - **Fidelity is unmeasured.** No test compares our output with After Effects itself, and users
-    are still finding behaviour bugs in features marked done.
+  - **Fidelity is only partly measured.** Eight scalar rotation/easing cases match the sampled After Effects reference. Most animation and rendered-frame fidelity is unmeasured; see [the comparison scope](docs/fidelity/README.md).
   - **After Effects projects can't be opened.** EffectCraft can't read `.aep` / `.aepx` files,
     and third-party After Effects plug-ins can't run.
   - **Reliability is uneven across platforms.** Early Linux users hit basic problems: viewer
